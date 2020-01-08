@@ -1,1 +1,0 @@
-Qual usar e quando usar?
