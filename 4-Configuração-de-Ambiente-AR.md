@@ -7,3 +7,4 @@ Para as compilações de APP AR que irão para as Lojas Oficiais (PlayStore / Ap
 **Assets>Plugins>Android** e colocar o arquivo **core-1.4.0.aar** dentro da pasta.
 
 Nas opções de configuração do arquivo, devemos selecionar as opções **Android** e **iOS**
+
