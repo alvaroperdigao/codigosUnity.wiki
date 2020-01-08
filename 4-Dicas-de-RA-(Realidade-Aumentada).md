@@ -1,6 +1,7 @@
 ## Objeto animado filho de TARGET
 
 Quando um Gameobject possui animação e ele é filho de um Target, ele costuma não respeitar o critério de visibilidade do Target.
+
 É necessário adicionar um slot no script principal do Vuforia, que manipula a visibilidade do Target, para alterar a visibilidade do Gameobject filho da mesma forma que altera a do Target.
 
 
