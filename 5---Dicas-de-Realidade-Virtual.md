@@ -5,3 +5,13 @@ https://github.com/microsoft/MixedRealityToolkit-Unity
 Que deve ser baixado na ABA de Releases, onde você baixa o **package**:
 
 https://github.com/microsoft/MixedRealityToolkit-Unity/releases
+.
+.
+
+.
+
+.
+
+##  Reportagens Interessantes:
+
+**https://medium.com/digitaladoption101/how-virtual-reality-can-boost-your-human-resources-55afcea54051**
