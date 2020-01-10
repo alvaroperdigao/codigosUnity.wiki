@@ -17,3 +17,12 @@ Para as compilações de APP AR que irão para as Lojas Oficiais (PlayStore / Ap
 
 Nas opções de configuração do arquivo, devemos selecionar as opções **Android** e **iOS**
 
+## Ferramentas de RV e RA fora do Unity
+
+**A-Frame** do Firefox usando JavaScript
+
+**AR Baseada em Geolocalização sem intalação de APP** de graça baseado em JavaScript
+
+https://medium.com/chialab-open-source/location-based-gps-augmented-reality-on-the-web-7a540c515b3c
+
+
